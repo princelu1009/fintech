@@ -29,7 +29,7 @@ Given a dataset for classification with $12$ features, how many times do we need
 > 2. $\frac{12\times13}{2} = 78$
 > 3. $2^{12}-1 = 4095$
 
-### Q3. CV counts for feature selection methods ($d$ features)
+### ==🔴Q3. CV counts for feature selection methods ($d$ features)==
 Same as above with $d$ features.
 
 > [!success]- 答案：$d$、$\frac{d(d+1)}{2}$、$2^d-1$
@@ -43,7 +43,7 @@ Given a dataset for classification with $6$ features, how many seconds do we nee
 > 2. 第 $k$ 輪試 $d-k+1$ 個大小為 $k$ 的子集：$1\cdot6 + 2\cdot5 + 3\cdot4 + 4\cdot3 + 5\cdot2 + 6\cdot1 = 56$
 > 3. $\sum_k k\binom{6}{k} = 6\cdot 2^5 = 192$
 
-### Q5. Time for feature selection methods ($d$ features)
+### ==🔴Q5. Time for feature selection methods ($d$ features)==
 Same as above with $d$ features.
 
 > [!success]- 答案：$d$、$\frac{d(d+1)(d+2)}{6}$、$d\cdot 2^{d-1}$

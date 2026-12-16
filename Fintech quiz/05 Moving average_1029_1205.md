@@ -40,7 +40,7 @@ tags: [fintech, quiz, moving-average]
 > [!success]- 答案：1, 2
 > 3、4 錯在「一定」：交叉只是參考訊號，盤整時常出現假訊號，均線本身也有落後性。
 
-### Q4. MA definition
+### ==🔴Q4. MA definition==
 在週線、月線、季線、年線的計算之中，請問用來計算平均的天數各是多少？（格式如 [10 20 30 50]）
 
 > [!success]- 答案：[5 20 60 240]

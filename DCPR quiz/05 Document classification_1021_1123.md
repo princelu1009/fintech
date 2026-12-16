@@ -14,7 +14,7 @@ tags: [DCPR, quiz, document-classification, NLP]
 - Doc 4: CDB
 - Doc 5: ACCA
 
-### Q1. TF-IDF
+### ==🔴Q1. TF-IDF==
 Given a collection of 5 documents with 4 tokens (or words), as shown above. Answer the following questions.
 1. What is their TF-IDF?
 2. Which token(s) is/are useless for classification? Why?
@@ -68,7 +68,7 @@ Format: round each element to four decimal places unless it is 0, such as "[0 0.
 > - 優點：方法簡單、速度快，不需要標記好的訓練語料。
 > - 缺點：無法處理詞庫沒有的新詞（未知詞，OOV，如人名、新流行語），也難以解決歧義（如「白癡造句」的例子），效果受詞庫品質影響很大。
 
-### Q5. Chinese word segmentation by dictionary
+### ==🔴Q5. Chinese word segmentation by dictionary==
 利用詞庫來進行斷詞，最常用到的兩種方法是？
 
 > [!success]- 答案：正向最大比對法、反向（逆向）最大比對法

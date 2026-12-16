@@ -16,7 +16,7 @@ What is the (open, high, low, close) of the corresponding weekly candlestick cha
 >
 > （原題寫 "daily candlestick chart"，應該是 weekly。）
 
-### Q2. RSI computation
+### ==🔴Q2. RSI computation==
 有一支股票過去 9 天的股價為 [3 1 4 3 4 5 3 6 13]，請根據這 9 天的資料來計算 RSI。（四捨五入至整數，不加百分比）
 
 > [!success]- 答案：75
